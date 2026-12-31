@@ -1,5 +1,7 @@
 # Bangalore Emergency Vehicle Routing System
 
+Explore ambulance routing in Bengaluru with road network data, hospital selection and simulated travel times.
+
 Full stack: OSRM (real road routing) + FastAPI backend (hospital selection, ML junction
 models, simulation, user auth) + React/Leaflet frontend. No paid API keys required for
 local dev - OSRM is self-hosted and the map uses free OpenStreetMap/CARTO tiles.
